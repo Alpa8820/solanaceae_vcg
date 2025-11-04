@@ -4,7 +4,7 @@ This repository is for a virtual card game (VCG) (as of now unnamed) that is hea
 It is a 1v1 card game that offers quick matches that are decided by the players' skill and actions rather than by randomness.
 
 The current state of this repo is best to be described as a prototype.
-Down the road there is multiplayer, using cryptographically secure [random numbers](https://github.com/Green-Sky/solanaceae_tox_p2prng) and state exchanges.
+Down the road there is multiplayer, using cryptographically secure [random numbers](https://github.com/alpa8820/solanaceae_tox_p2prng) and state exchanges.
 
 ## Gameplay
 
@@ -86,5 +86,5 @@ Down the road there is multiplayer, using cryptographically secure [random numbe
 
 Game Design by Bankraeuber
 
-Programming by https://github.com/Green-Sky
+Programming by https://github.com/alpa8820
 

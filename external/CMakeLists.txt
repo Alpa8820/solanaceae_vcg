@@ -4,7 +4,7 @@ include(FetchContent)
 
 if (NOT TARGET solanaceae_util)
 	FetchContent_Declare(solanaceae_util
-		GIT_REPOSITORY https://github.com/Green-Sky/solanaceae_util.git
+		GIT_REPOSITORY https://github.com/alpa8820/solanaceae_util.git
 		GIT_TAG master
 	)
 	FetchContent_MakeAvailable(solanaceae_util)
@@ -12,7 +12,7 @@ endif()
 
 if (NOT TARGET solanaceae_plugin)
 	FetchContent_Declare(solanaceae_plugin
-		GIT_REPOSITORY https://github.com/Green-Sky/solanaceae_plugin.git
+		GIT_REPOSITORY https://github.com/alpa8820/solanaceae_plugin.git
 		GIT_TAG master
 	)
 	FetchContent_MakeAvailable(solanaceae_plugin)
@@ -20,7 +20,7 @@ endif()
 
 if (NOT TARGET solanaceae_contact)
 	FetchContent_Declare(solanaceae_contact
-		GIT_REPOSITORY https://github.com/Green-Sky/solanaceae_contact.git
+		GIT_REPOSITORY https://github.com/alpa8820/solanaceae_contact.git
 		GIT_TAG master
 	)
 	FetchContent_MakeAvailable(solanaceae_contact)
@@ -28,7 +28,7 @@ endif()
 
 if (NOT TARGET p2prng)
 	FetchContent_Declare(p2prng
-		GIT_REPOSITORY https://github.com/Green-Sky/p2prng.git
+		GIT_REPOSITORY https://github.com/alpa8820/p2prng.git
 		GIT_TAG master
 	)
 	FetchContent_MakeAvailable(p2prng)
